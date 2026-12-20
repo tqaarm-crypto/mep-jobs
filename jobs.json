@@ -1,1 +1,159 @@
-[]
+{
+ "updated": "2026-12-20T09:50:00+02:00",
+ "items": [
+  {
+   "id": "tline-mep-2026-12-20",
+   "type": "job",
+   "title": "MEP Engineer",
+   "org": "Tline",
+   "place": "العاصمة الإدارية، القاهرة، مصر",
+   "deadline": "",
+   "details": "متابعة تركيب أعمال MEP في المشروع والتنسيق بين مقاولي الأنظمة وحل التعارضات أثناء التنفيذ. مراجعة الاعتمادات الفرعية (submittals) وتسجيل أي تعديلات على أنظمة الميكانيكا والكهرباء والصحي.",
+   "url": "https://wuzzuf.net/jobs/p/j4c9qr6clgce-mep-engineer-tline-cairo-egypt",
+   "section": "mep"
+  },
+  {
+   "id": "kbr-cp-inspection-2026-12-19",
+   "type": "job",
+   "title": "Senior Inspection Engineer – Cathodic Protection (PMC)",
+   "org": "KBR",
+   "place": "أبوظبي، الإمارات",
+   "deadline": "",
+   "details": "تفتيش واختبار وتقييم أنظمة الحماية الكاثودية (تيار قسري وأنودات قابلة للاستهلاك) في مشاريع EPC كبرى بدور PMC. الخبرة المطلوبة في أنظمة CP والفحص الفني للمشاريع النفطية.",
+   "url": "https://www.founditgulf.com/job/senior-inspection-engineer-specializing-in-cathodic-protection-cp-kbr-engineering-inc-saudi-arabia-70347313",
+   "section": "cp"
+  },
+  {
+   "id": "cppe-lead-pipeline-2026-12-18",
+   "type": "job",
+   "title": "Lead Engineer (Pipeline)",
+   "org": "China Petroleum Pipeline Engineering (CPPE-AD)",
+   "place": "أبوظبي، الإمارات",
+   "deadline": "",
+   "details": "قيادة أعمال هندسة خطوط الأنابيب في مشروع قائم بأبوظبي بعقد كامل الوقت. مطلوب بكالوريوس هندسة ميكانيكا أو مدنية أو خطوط أنابيب وخبرة 15 سنة أو أكثر.",
+   "url": "https://latestgulfjobs.com/jobs/lead-engineer-pipeline-abu-dhabi-18-dec-2026/",
+   "section": "gas"
+  },
+  {
+   "id": "sayi-mep-coord-2026-12-17",
+   "type": "job",
+   "title": "MEP Coordinator – Mechanical / Electrical",
+   "org": "Sayi Consulting (لصالح شركة مقاولات MEP في دبي)",
+   "place": "دبي، الإمارات",
+   "deadline": "",
+   "details": "إعداد ومراجعة الرسومات التنفيذية المنسّقة (shop drawings) لأنظمة MEP والتنسيق بين التخصصات. يشترط خبرة خليجية وخبرة في مقاولات MEP، والراتب المعلن 8–10 آلاف درهم.",
+   "url": "https://www.qarera.com/job/3539760",
+   "section": "mep"
+  },
+  {
+   "id": "worley-lead-pipeline-2026-12-16",
+   "type": "job",
+   "title": "Lead Pipeline Engineer",
+   "org": "Worley",
+   "place": "أبوظبي، الإمارات",
+   "deadline": "",
+   "details": "وظيفة قيادية في هندسة خطوط الأنابيب ضمن فريق الطاقة والكيماويات والموارد في Worley بأبوظبي. المستوى Senior والعمل من الموقع (on-site).",
+   "url": "https://notify.careers/postings/95ac6aaf-8a3e-4f0a-91bd-d1785076eeab",
+   "section": "gas"
+  },
+  {
+   "id": "siemens-energy-grad-eg27",
+   "type": "internship",
+   "title": "Future Energy | Graduates Program [Technical] – Egypt '27",
+   "org": "Siemens Energy",
+   "place": "القاهرة، مصر",
+   "deadline": "",
+   "details": "برنامج خريجين فني (Entry-Level / Graduate) بدوام كامل في مقر سيمنز إنرجي بالقاهرة، ضمن برنامج Future Energy لمخرّجي 2027. مناسب لحديثي التخرج في الهندسة للدخول في قطاع الطاقة.",
+   "url": "https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Future-Energy-Graduates-Program-Technical-Egypt-27/307676",
+   "section": "mep"
+  },
+  {
+   "id": "eijc-mep-coord-2026-12-07",
+   "type": "job",
+   "title": "MEP Coordinator",
+   "org": "Eijc",
+   "place": "دبي، الإمارات",
+   "deadline": "",
+   "details": "تنسيق فني مع المالك والاستشاري في أنظمة التكييف والكهرباء ومكافحة الحريق والإنذار، ومتابعة اعتمادات المواد والمخططات. إشراف على تركيب أنظمة MEP أثناء التنفيذ.",
+   "url": "https://eijc.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1001/job/1114",
+   "section": "mep"
+  },
+  {
+   "id": "details-mep-2026-12-07",
+   "type": "job",
+   "title": "مهندس MEP",
+   "org": "DETAILS Construction & Management",
+   "place": "القاهرة، مصر",
+   "deadline": "2027-01-06",
+   "details": "مطلوب بكالوريوس هندسة (كهرباء أو مدنية أو ميكانيكا) مع إجادة AutoCAD وRevit وNavisworks ومعرفة بأنظمة التكييف والتهوية والكهرباء. التقديم متاح حتى 6 يناير 2027.",
+   "url": "https://www.seras.app/jobs/%D9%85%D9%87%D9%86%D8%AF%D8%B3-mep-1027166/",
+   "section": "mep"
+  },
+  {
+   "id": "aramco-corrosion-2026-12-06",
+   "type": "job",
+   "title": "Corrosion Engineer",
+   "org": "Saudi Aramco",
+   "place": "المملكة العربية السعودية",
+   "deadline": "",
+   "details": "وظيفة مهندس تآكل داخل فرق الهندسة في أرامكو، تشمل تقييم التآكل واختيار المواد وحماية الأنظمة المعدنية. منشورة على موقع التوظيف الرسمي لأرامكو.",
+   "url": "https://careers.aramco.com/expat_uk/job/Corrosion-Engineer/857490123/",
+   "section": "cp"
+  },
+  {
+   "id": "aramco-lead-corrosion-2026-12-06",
+   "type": "job",
+   "title": "Lead Corrosion Engineer",
+   "org": "Saudi Aramco (عبر Rigzone)",
+   "place": "المملكة العربية السعودية",
+   "deadline": "",
+   "details": "وظيفة قيادية في هندسة التآكل بأرامكو، مطلوب خبرة 10 سنوات أو أكثر وبكالوريوس هندسة. تشمل الإشراف على استراتيجيات الحماية من التآكل في الأصول النفطية.",
+   "url": "https://www.rigzone.com/oil/jobs/postings/1297568_Lead_Corrosion_Engineer",
+   "section": "cp"
+  },
+  {
+   "id": "natgas-design-2026-12-03",
+   "type": "job",
+   "title": "Design Engineer – Gas Networks",
+   "org": "NATGAS",
+   "place": "محرم بك، الإسكندرية، مصر",
+   "deadline": "2027-01-16",
+   "details": "مراجعة تصميمات شبكات الغاز ومسارات الخطوط طبقًا للمعايير الدولية وتحليل الشبكات لأفضل تكلفة وإعداد الدراسات الفنية. مطلوب هندسة ميكانيكا وخبرة 1–3 سنوات وAutoCAD، ويُفضّل Synergi Gas أو Revit.",
+   "url": "https://bosla-jobs.com/job/design-engineer-e04e57c4-8401-4f1e-95ec-025b7840cf9f",
+   "section": "gas"
+  },
+  {
+   "id": "wood-senior-cp-2026-12-02",
+   "type": "job",
+   "title": "Senior Cathodic Protection Engineer",
+   "org": "Wood",
+   "place": "المملكة العربية السعودية",
+   "deadline": "",
+   "details": "تصميم أنظمة الحماية الكاثودية لمشاريع النفط والغاز والمصافي والمنشآت البحرية وإعداد الرسومات والوثائق الفنية طبقًا لمعايير أرامكو وسابك ومعادن. يشترط معرفة بأنظمة CP ومستوى NACE CP.",
+   "url": "https://sa.jobiglo.com/job-senior-cathodic-protection-engineer-j-6b1030bf1847b6117e0454ac",
+   "section": "cp"
+  },
+  {
+   "id": "ampp-cp2",
+   "type": "course",
+   "title": "Cathodic Protection Technician (CP2) Certification",
+   "org": "AMPP",
+   "place": "أونلاين أو حضوري حسب جدول الدورة",
+   "deadline": "",
+   "details": "شهادة CP2 من AMPP: دورة 5 أيام تجمع النظري والتطبيق الميداني في اختبار أنظمة الحماية الكاثودية وتشخيصها، وتشمل تسجيل الامتحان. مناسبة للفنيين والمهندسين المبتدئين في CP.",
+   "url": "https://www.ampp.org/education/education-resources/courses-by-program/cathodic-protection/cp-technician",
+   "section": "cp"
+  },
+  {
+   "id": "ampp-cp4",
+   "type": "course",
+   "title": "Cathodic Protection Specialist (CP4) Certification",
+   "org": "AMPP",
+   "place": "أونلاين أو حضوري حسب جدول الدورة",
+   "deadline": "",
+   "details": "أعلى مستوى في شهادات AMPP للحماية الكاثودية: تصميم متقدم وحسابات الأنظمة وتنفيذها مع تسجيل الامتحان. مناسبة لمن يقود تصميم وصيانة أنظمة CP في المنشآت الكبيرة.",
+   "url": "https://www.ampp.org/education/education-resources/courses-by-program/cathodic-protection/cp-specialist",
+   "section": "cp"
+  }
+ ]
+}
