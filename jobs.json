@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:50:00+02:00",
+ "updated": "2026-12-21T08:15:00+02:00",
  "items": [
   {
    "id": "cppe-lead-pipeline-2026-12-18",
@@ -19,7 +19,7 @@
    "org": "Worley",
    "place": "أبوظبي، الإمارات",
    "deadline": "",
-   "details": "وظيفة قيادية في هندسة خطوط الأنابيب ضمن فريق الطاقة والكيماويات والموارد في Worley بأبوظبي. المستوى Senior والعمل من الموقع (on-site).",
+   "details": "وظيفة قيادية في هندسة خطوط الأنابيب ضمن فريق الطاقة والكيماويات والموارد في Worley بأبوظبي، لمشاريع أدنوك بنموذج PMC. المستوى Senior والعمل من الموقع.",
    "url": "https://notify.careers/postings/95ac6aaf-8a3e-4f0a-91bd-d1785076eeab",
    "section": "gas"
   },
@@ -68,14 +68,14 @@
    "section": "cp"
   },
   {
-   "id": "wood-principal-cp-2026-11-29",
+   "id": "adnoc-senior-specialist-corrosion-2026-12-10",
    "type": "job",
-   "title": "TPE V / Principal Cathodic Protection Engineer",
-   "org": "Wood",
-   "place": "الخبر، السعودية",
+   "title": "Senior Specialist – Corrosion",
+   "org": "ADNOC Onshore",
+   "place": "أبوظبي، الإمارات",
    "deadline": "",
-   "details": "تصميم أنظمة الحماية الكاثودية لمشاريع النفط والغاز والمصافي والمنشآت البحرية والتعدين، وإعداد الرسومات والوثائق الفنية طبقًا لمعايير أرامكو وسابك ومعادن. مطلوب خبرة 10–12 سنة ومستوى NACE CP.",
-   "url": "https://ehif.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx-1/job/29733",
+   "details": "مرجع فني أول في التآكل وهندسة المواد لمرافق أدنوك: تقييم التآكل واختيار المواد والحماية الكاثودية ودعم التصميم والتطوير. الطلب مفتوح على بوابة التوظيف الرسمية لأدنوك.",
+   "url": "https://jobs.adnoc.ae/us/en/job/34360/SENIOR-SPECIALIST-CORROSION",
    "section": "cp"
   },
   {
@@ -87,39 +87,6 @@
    "deadline": "",
    "details": "قيادة خدمات هندسة المواد والتآكل لعملاء Wood: إدارة التآكل واختيار المواد والطلاءات واللحام والميتالورجيا وتقييم السلامة والحماية الكاثودية، مع إرشاد المهندسين الأصغر.",
    "url": "https://ehif.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx-1/job/34084",
-   "section": "cp"
-  },
-  {
-   "id": "adnoc-cp-2026-12-20",
-   "type": "job",
-   "title": "Senior Engineer, Cathodic Protection",
-   "org": "ADNOC Onshore",
-   "place": "أبوظبي، الإمارات",
-   "deadline": "",
-   "details": "مهندس أول للحماية الكاثودية في ADNOC Onshore داخل قطاع المشاريع والهندسة والتشغيل بأبوظبي. الطلب منشور ومفتوح على بوابة التوظيف الرسمية لأدنوك.",
-   "url": "https://adnocgroup.phenompro.com/us/en/job/31418/Senior-Engineer-Cathodic-Protection",
-   "section": "cp"
-  },
-  {
-   "id": "aramco-corrosion-2026-12-06",
-   "type": "job",
-   "title": "Corrosion Engineer",
-   "org": "Saudi Aramco",
-   "place": "المملكة العربية السعودية",
-   "deadline": "",
-   "details": "وظيفة مهندس تآكل داخل فرق الهندسة في أرامكو، تشمل تقييم التآكل واختيار المواد وحماية الأنظمة المعدنية. منشورة على موقع التوظيف الرسمي لأرامكو.",
-   "url": "https://careers.aramco.com/expat_uk/job/Corrosion-Engineer/857490123/",
-   "section": "cp"
-  },
-  {
-   "id": "aramco-lead-corrosion-2026-12-06",
-   "type": "job",
-   "title": "Lead Corrosion Engineer",
-   "org": "Saudi Aramco (عبر Rigzone)",
-   "place": "المملكة العربية السعودية",
-   "deadline": "",
-   "details": "وظيفة قيادية في هندسة التآكل بأرامكو، مطلوب خبرة 10 سنوات أو أكثر وبكالوريوس هندسة. تشمل الإشراف على استراتيجيات الحماية من التآكل في الأصول النفطية.",
-   "url": "https://www.rigzone.com/oil/jobs/postings/1297568_Lead_Corrosion_Engineer",
    "section": "cp"
   },
   {
@@ -154,6 +121,39 @@
    "details": "أعلى مستوى في شهادات AMPP للحماية الكاثودية: تصميم متقدم وحسابات الأنظمة وتنفيذها مع تسجيل الامتحان. مناسبة لمن يقود تصميم وصيانة أنظمة CP في المنشآت الكبيرة.",
    "url": "https://www.ampp.org/education/education-resources/courses-by-program/cathodic-protection/cp-specialist",
    "section": "cp"
+  },
+  {
+   "id": "mepconstruction-tech-office-2026-12-21",
+   "type": "job",
+   "title": "Mechanical Technical Office Engineer",
+   "org": "MEP Construction",
+   "place": "القاهرة الجديدة، مصر",
+   "deadline": "",
+   "details": "إعداد ومراجعة الشوب دروينج الميكانيكية والتنفيذية، ومراجعة مواصفات المشروع وكراسات الشروط وجداول الكميات ومتطلبات العقود، وتجهيز المستندات الفنية لأعمال MEP.",
+   "url": "https://wuzzuf.net/jobs/p/sivwvjgd0azy-mechanical-technical-office-engineer-mep-construction-cairo-egypt",
+   "section": "mep"
+  },
+  {
+   "id": "dme-senior-mech-bim-2026-12-21",
+   "type": "job",
+   "title": "Senior Mechanical BIM Engineer",
+   "org": "DME Holding",
+   "place": "مصر الجديدة، القاهرة، مصر",
+   "deadline": "",
+   "details": "قيادة فريق المكتب الفني الميكانيكي: دقة الموديلات ونماذج BIM الميكانيكية، وضبط الجودة الفنية وتسليم الأعمال في مواعيدها.",
+   "url": "https://wuzzuf.net/jobs/p/fzmhaazijozj-senior-mechanical-bim-engineer-dme-holding-cairo-egypt",
+   "section": "mep"
+  },
+  {
+   "id": "raqmu-tech-office-2026-12-21",
+   "type": "job",
+   "title": "Mechanical Technical Office Engineer",
+   "org": "RAQMU for Building and Construction",
+   "place": "القاهرة، مصر",
+   "deadline": "",
+   "details": "إعداد ومراجعة شوب دروينج الميكانيكا (تكييف وصحي ومكافحة حريق) من رسومات التصميم، والتنسيق مع التخصصات التانية لحل التعارضات، وتجهيز اعتمادات المواد.",
+   "url": "https://wuzzuf.net/jobs/p/gbgvzg5ejfom-mechanical-technical-office-engineer-raqmu-for-building-and-construction-cairo-egypt",
+   "section": "mep"
   },
   {
    "id": "tline-mep-2026-12-20",
@@ -211,6 +211,28 @@
    "section": "mep"
   },
   {
+   "id": "alghanim-winter-intern-2027",
+   "type": "internship",
+   "title": "Alghanim International Winter Internship Program 2027",
+   "org": "Alghanim International Egypt",
+   "place": "القاهرة، مصر والشارقة، الإمارات",
+   "deadline": "",
+   "details": "برنامج تدريب شتوي لحديثي التخرج في تخصصات الهندسة والتسويق والمحاسبة والقانون، عمل من المقر، والتقديم مفتوح على صفحة البرنامج.",
+   "url": "https://egyincs.com/opportunities/alghanim-international-winter-internship-program/",
+   "section": "mep"
+  },
+  {
+   "id": "doosan-hvac-dabaa-2026-12-11",
+   "type": "job",
+   "title": "Mechanical Engineer (HVAC)",
+   "org": "Doosan Enerbility",
+   "place": "الضبعة، مطروح، مصر",
+   "deadline": "",
+   "details": "تصميم أنظمة التكييف والتهوية كاملة (وحدات مناولة هواء، تشيلر، غلايات، دكتات، مواسير هيدرونيك وVRF) ونمذجتها، في مشروع محطة الضبعة النووية.",
+   "url": "https://wuzzuf.net/jobs/p/p02ekqknvspl-mechanical-engineer-hvac-doosan-enerbility-co-ltd-matruh-egypt",
+   "section": "mep"
+  },
+  {
    "id": "eijc-mep-coord-2026-12-07",
    "type": "job",
    "title": "MEP Coordinator",
@@ -241,17 +263,6 @@
    "deadline": "",
    "details": "برنامج خريجين فني (Entry-Level / Graduate) بدوام كامل في مقر سيمنز إنرجي بالقاهرة، ضمن برنامج Future Energy لمخرّجي 2027. مناسب لحديثي التخرج في الهندسة للدخول في قطاع الطاقة.",
    "url": "https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Future-Energy-Graduates-Program-Technical-Egypt-27/307676",
-   "section": "mep"
-  },
-  {
-   "id": "hitachi-energy-intern-2026-12-20",
-   "type": "internship",
-   "title": "Intern – Transformers Business (Engineering Students)",
-   "org": "Hitachi Energy",
-   "place": "العاشر من رمضان، الشرقية، مصر",
-   "deadline": "",
-   "details": "برنامج تدريب داخل مصنع محولات هيتاشي إنرجي بالعاشر من رمضان لطلبة الفرقة الثالثة والرابعة (ميكانيكا، قوى كهربية، ميكاترونكس، أتمتة)، بحضور كامل طوال فترة التدريب.",
-   "url": "https://www.hitachienergy.com/careers/open-jobs/details/JID3-225524",
    "section": "mep"
   }
  ]
