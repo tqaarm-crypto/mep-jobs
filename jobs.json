@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-21T08:15:00+02:00",
+ "updated": "2026-12-22T08:55:00+02:00",
  "items": [
+  {
+   "id": "shell-gas-processing-2026-12-18",
+   "type": "job",
+   "title": "Lead Process Engineer – Gas Processing",
+   "org": "Shell",
+   "place": "المعادي، القاهرة، مصر",
+   "deadline": "",
+   "details": "وظيفة قيادية في هندسة العمليات لمعالجة الغاز داخل شل مصر (المعادي، القاهرة)، دوام كامل ومن مكتب الشركة. الإعلان على بوابة التوظيف الرسمية لشل.",
+   "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Lead-Process-Engineer---Gas-Processing_R215321-1",
+   "section": "gas"
+  },
   {
    "id": "cppe-lead-pipeline-2026-12-18",
    "type": "job",
@@ -79,17 +90,6 @@
    "section": "cp"
   },
   {
-   "id": "wood-lead-corrosion-2026-12-07",
-   "type": "job",
-   "title": "Lead Materials and Corrosion Engineer",
-   "org": "Wood",
-   "place": "أبوظبي، الإمارات",
-   "deadline": "",
-   "details": "قيادة خدمات هندسة المواد والتآكل لعملاء Wood: إدارة التآكل واختيار المواد والطلاءات واللحام والميتالورجيا وتقييم السلامة والحماية الكاثودية، مع إرشاد المهندسين الأصغر.",
-   "url": "https://ehif.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx-1/job/34084",
-   "section": "cp"
-  },
-  {
    "id": "ampp-cp1",
    "type": "course",
    "title": "Cathodic Protection Tester (CP1) Certification",
@@ -121,6 +121,28 @@
    "details": "أعلى مستوى في شهادات AMPP للحماية الكاثودية: تصميم متقدم وحسابات الأنظمة وتنفيذها مع تسجيل الامتحان. مناسبة لمن يقود تصميم وصيانة أنظمة CP في المنشآت الكبيرة.",
    "url": "https://www.ampp.org/education/education-resources/courses-by-program/cathodic-protection/cp-specialist",
    "section": "cp"
+  },
+  {
+   "id": "safeer-mep-dubai-2026-12-20",
+   "type": "job",
+   "title": "Mechanical, Electrical and Plumbing (MEP) Engineer",
+   "org": "Safeer Engineering Consultants",
+   "place": "دبي، الإمارات",
+   "deadline": "",
+   "details": "مهندس MEP في مكتب استشارات هندسية بدبي: دوام كامل وعمل من الموقع على أنظمة الميكانيكا والكهرباء والصحي للمشاريع، مع إجادة AutoCAD والالتزام بالكود.",
+   "url": "https://www.collective.work/jobs/en/mechanical-electrical-and-plumbing-engineer-cmxvr1tx8cob101e9gnp38a07-139y",
+   "section": "mep"
+  },
+  {
+   "id": "siemens-power-intern-2026-12-16",
+   "type": "internship",
+   "title": "Power System (Part-Time) Internship",
+   "org": "Siemens (Smart Infrastructure)",
+   "place": "القاهرة، مصر",
+   "deadline": "",
+   "details": "تدريب دوام جزئي لأنظمة القوى والحماية في Siemens Smart Infrastructure بالقاهرة: دعم فريق الهندسة في دراسات أنظمة القوى والحماية وتطوير المهارات الفنية.",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/533014",
+   "section": "mep"
   },
   {
    "id": "mepconstruction-tech-office-2026-12-21",
@@ -230,17 +252,6 @@
    "deadline": "",
    "details": "تصميم أنظمة التكييف والتهوية كاملة (وحدات مناولة هواء، تشيلر، غلايات، دكتات، مواسير هيدرونيك وVRF) ونمذجتها، في مشروع محطة الضبعة النووية.",
    "url": "https://wuzzuf.net/jobs/p/p02ekqknvspl-mechanical-engineer-hvac-doosan-enerbility-co-ltd-matruh-egypt",
-   "section": "mep"
-  },
-  {
-   "id": "eijc-mep-coord-2026-12-07",
-   "type": "job",
-   "title": "MEP Coordinator",
-   "org": "Eijc",
-   "place": "دبي، الإمارات",
-   "deadline": "",
-   "details": "تنسيق فني مع المالك والاستشاري في أنظمة التكييف والكهرباء ومكافحة الحريق والإنذار، ومتابعة اعتمادات المواد والمخططات. إشراف على تركيب أنظمة MEP أثناء التنفيذ.",
-   "url": "https://eijc.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx/job/1114",
    "section": "mep"
   },
   {
