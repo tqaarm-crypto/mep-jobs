@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:55:00+02:00",
+ "updated": "2026-12-23T08:35:00+02:00",
  "items": [
   {
    "id": "shell-gas-processing-2026-12-18",
@@ -68,6 +68,17 @@
    "section": "gas"
   },
   {
+   "id": "spie-metallurgical-corrosion-qatar-2026-12-21",
+   "type": "job",
+   "title": "Metallurgical Engineer (Corrosion)",
+   "org": "SPIE Global Services Energy",
+   "place": "قطر",
+   "deadline": "",
+   "details": "مهندس ميتالورجيا وتآكل بعقد مؤقت 6 شهور ودوام كامل: اختيار المواد واللحام والمعالجة الحرارية وإدارة التآكل وتحليل الأعطال في منشآت النفط والغاز والبتروكيماويات. الإعلان على صفحة التوظيف الرسمية لـSPIE.",
+   "url": "https://spiegse-career.talent-soft.com/offre-de-emploi/emploi-metallurgical-engineer-corrosion-m-f_45739.aspx",
+   "section": "cp"
+  },
+  {
    "id": "kbr-cp-inspection-2026-12-19",
    "type": "job",
    "title": "Senior Inspection Engineer – Cathodic Protection (PMC)",
@@ -121,6 +132,39 @@
    "details": "أعلى مستوى في شهادات AMPP للحماية الكاثودية: تصميم متقدم وحسابات الأنظمة وتنفيذها مع تسجيل الامتحان. مناسبة لمن يقود تصميم وصيانة أنظمة CP في المنشآت الكبيرة.",
    "url": "https://www.ampp.org/education/education-resources/courses-by-program/cathodic-protection/cp-specialist",
    "section": "cp"
+  },
+  {
+   "id": "adcons-tech-office-2026-12-23",
+   "type": "job",
+   "title": "Mechanical Technical Office Engineer",
+   "org": "ADCONS",
+   "place": "مصر الجديدة، القاهرة، مصر",
+   "deadline": "",
+   "details": "إعداد ومراجعة الشوب دروينج الميكانيكية واعتمادات المواد والمستندات الفنية طبقًا لمواصفات المشروع، داخل مكتب فني.",
+   "url": "https://wuzzuf.net/jobs/p/1hub8yq5g6ms-mechanical-technical-office-engineer-adcons-cairo-egypt",
+   "section": "mep"
+  },
+  {
+   "id": "jadeer-tech-office-2026-12-23",
+   "type": "job",
+   "title": "Mechanical Technical Office Engineer (PMO)",
+   "org": "Jadeer Group",
+   "place": "القاهرة الجديدة، مصر",
+   "deadline": "",
+   "details": "مهندس ميكانيكا لمكتب فني المالك (PMO Owner's Technical Office) في مشاريع تطوير عقاري: مراجعة التصميمات والتنفيذ والاعتمادات لصالح المالك.",
+   "url": "https://wuzzuf.net/jobs/p/fhppqmrwpzul-mechanical-technical-office-engineer-jadeer-group-cairo-egypt",
+   "section": "mep"
+  },
+  {
+   "id": "zero-design-tech-office-2026-12-21",
+   "type": "job",
+   "title": "Mechanical Technical Office Engineer",
+   "org": "Z.E.RO Design",
+   "place": "الشيخ زايد، الجيزة، مصر",
+   "deadline": "",
+   "details": "مهندس مكتب فني ميكانيكا لمشروع 205 Fedden Construction، عمل هجين: إعداد ومراجعة الرسومات التنفيذية والتنسيق مع باقي التخصصات.",
+   "url": "https://wuzzuf.net/jobs/p/xh49njbzd2te-mechanical-technical-office-engineer-z-e-ro-design-giza-egypt",
+   "section": "mep"
   },
   {
    "id": "safeer-mep-dubai-2026-12-20",
