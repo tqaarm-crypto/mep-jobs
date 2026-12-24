@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:35:00+02:00",
+ "updated": "2026-12-24T09:10:00+02:00",
  "items": [
   {
    "id": "shell-gas-processing-2026-12-18",
@@ -132,6 +132,39 @@
    "details": "أعلى مستوى في شهادات AMPP للحماية الكاثودية: تصميم متقدم وحسابات الأنظمة وتنفيذها مع تسجيل الامتحان. مناسبة لمن يقود تصميم وصيانة أنظمة CP في المنشآت الكبيرة.",
    "url": "https://www.ampp.org/education/education-resources/courses-by-program/cathodic-protection/cp-specialist",
    "section": "cp"
+  },
+  {
+   "id": "deutschland-hvac-estimation-2026-12-24",
+   "type": "job",
+   "title": "HVAC Design and Cost Estimation Engineer",
+   "org": "Deutschland Technology Limited",
+   "place": "شيراتون، القاهرة، مصر",
+   "deadline": "",
+   "details": "تصميم أنظمة التكييف وتقدير تكاليفها: حسابات الأحمال واختيار المعدات وإعداد الكميات والتسعير لعروض مشاريع HVAC، دوام كامل من الموقع.",
+   "url": "https://wuzzuf.net/jobs/p/q2nwxegn4mn7-hvac-design-and-cost-estimation-engineer-deutschland-technology-limited-cairo-egypt",
+   "section": "mep"
+  },
+  {
+   "id": "ece-mech-site-2026-12-24",
+   "type": "job",
+   "title": "Mechanical Site Engineer",
+   "org": "ECE",
+   "place": "القاهرة، مصر",
+   "deadline": "",
+   "details": "مهندس موقع ميكانيكا: مراجعة كراسة الشروط والتصميمات الميكانيكية ومتابعة التنفيذ في مشاريع المقاولات.",
+   "url": "https://wuzzuf.net/jobs/p/npvwxxmrdika-mechanical-site-engineer-ece-cairo-egypt",
+   "section": "mep"
+  },
+  {
+   "id": "vision-mech-2026-12-24",
+   "type": "job",
+   "title": "Mechanical Engineer",
+   "org": "Vision For Engineering And Contracting",
+   "place": "القاهرة الجديدة، مصر",
+   "deadline": "",
+   "details": "مهندس ميكانيكا في شركة مقاولات: متابعة أعمال الميكانيكا في المشاريع والتنسيق مع باقي التخصصات، دوام كامل من الموقع.",
+   "url": "https://wuzzuf.net/jobs/p/g4jrhgfbiqvu-mechanical-engineer-vision-for-engineering-and-contracting-cairo-egypt",
+   "section": "mep"
   },
   {
    "id": "adcons-tech-office-2026-12-23",
