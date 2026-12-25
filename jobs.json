@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:10:00+02:00",
+ "updated": "2026-12-25T08:25:00+02:00",
  "items": [
   {
    "id": "shell-gas-processing-2026-12-18",
@@ -68,6 +68,17 @@
    "section": "gas"
   },
   {
+   "id": "kbr-corrosion-brownfield-2026-12-23",
+   "type": "job",
+   "title": "Specialist Material & Corrosion Engineer (Brownfield) (Offshore)",
+   "org": "KBR",
+   "place": "أبوظبي، الإمارات",
+   "deadline": "",
+   "details": "مهندس مواد وتآكل لمشاريع brownfield بحرية: اختيار المواد وتقييم التآكل والحماية الكاثودية ودعم سلامة الأصول في مشاريع النفط والغاز. الإعلان على بوابة KBR الرسمية.",
+   "url": "https://kbr.wd5.myworkdayjobs.com/en-US/KBR_Careers/job/Specialist-Material---Corrosion-Engineer--Brownfield---Offshore-_R2132710",
+   "section": "cp"
+  },
+  {
    "id": "spie-metallurgical-corrosion-qatar-2026-12-21",
    "type": "job",
    "title": "Metallurgical Engineer (Corrosion)",
@@ -87,17 +98,6 @@
    "deadline": "",
    "details": "تفتيش واختبار وتقييم أنظمة الحماية الكاثودية (تيار قسري وأنودات قابلة للاستهلاك) في مشاريع EPC كبرى بدور PMC. الإعلان منشور على بوابة التوظيف الرسمية لـKBR.",
    "url": "https://kbr.wd5.myworkdayjobs.com/en-US/KBR_Careers/job/Senior-Inspection-Engineer-specializing-in-Cathodic-Protection--CP-_R2132567-1",
-   "section": "cp"
-  },
-  {
-   "id": "adnoc-senior-specialist-corrosion-2026-12-10",
-   "type": "job",
-   "title": "Senior Specialist – Corrosion",
-   "org": "ADNOC Onshore",
-   "place": "أبوظبي، الإمارات",
-   "deadline": "",
-   "details": "مرجع فني أول في التآكل وهندسة المواد لمرافق أدنوك: تقييم التآكل واختيار المواد والحماية الكاثودية ودعم التصميم والتطوير. الطلب مفتوح على بوابة التوظيف الرسمية لأدنوك.",
-   "url": "https://jobs.adnoc.ae/us/en/job/34360/SENIOR-SPECIALIST-CORROSION",
    "section": "cp"
   },
   {
@@ -132,6 +132,17 @@
    "details": "أعلى مستوى في شهادات AMPP للحماية الكاثودية: تصميم متقدم وحسابات الأنظمة وتنفيذها مع تسجيل الامتحان. مناسبة لمن يقود تصميم وصيانة أنظمة CP في المنشآت الكبيرة.",
    "url": "https://www.ampp.org/education/education-resources/courses-by-program/cathodic-protection/cp-specialist",
    "section": "cp"
+  },
+  {
+   "id": "highart-electrical-to-2026-12-25",
+   "type": "job",
+   "title": "Electrical Engineer (Technical Office)",
+   "org": "High Art",
+   "place": "شيراتون، القاهرة، مصر",
+   "deadline": "",
+   "details": "مهندس كهرباء مكتب فني: مراجعة وإعداد لوحات ومستندات الأعمال الكهربائية واعتمادات المواد والتنسيق مع تخصصات MEP التانية.",
+   "url": "https://wuzzuf.net/jobs/p/clcpbkibhxce-electrical-engineer-technical-office-high-art-cairo-egypt",
+   "section": "mep"
   },
   {
    "id": "deutschland-hvac-estimation-2026-12-24",
