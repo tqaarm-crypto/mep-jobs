@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T08:15:00+02:00",
+ "updated": "2026-12-28T08:50:00+02:00",
  "items": [
   {
    "id": "shell-gas-processing-2026-12-18",
@@ -68,6 +68,17 @@
    "section": "gas"
   },
   {
+   "id": "aramco-downstream-corrosion-2026-12-27",
+   "type": "job",
+   "title": "Downstream Corrosion Engineer",
+   "org": "Saudi Aramco",
+   "place": "المملكة العربية السعودية",
+   "deadline": "",
+   "details": "مهندس تآكل لمصافي وبتروكيماويات أرامكو: تقييم التآكل واختيار المواد وبرامج المراقبة والوقاية. مطلوب خبرة 15 سنة أو أكثر وبكالوريوس هندسة، والإعلان على موقع أرامكو الرسمي.",
+   "url": "https://careers.aramco.com/expat_uk/job/Downstream-Corrosion-Engineer/857506823/",
+   "section": "cp"
+  },
+  {
    "id": "kbr-corrosion-brownfield-2026-12-23",
    "type": "job",
    "title": "Specialist Material & Corrosion Engineer (Brownfield) (Offshore)",
@@ -132,6 +143,17 @@
    "details": "أعلى مستوى في شهادات AMPP للحماية الكاثودية: تصميم متقدم وحسابات الأنظمة وتنفيذها مع تسجيل الامتحان. مناسبة لمن يقود تصميم وصيانة أنظمة CP في المنشآت الكبيرة.",
    "url": "https://www.ampp.org/education/education-resources/courses-by-program/cathodic-protection/cp-specialist",
    "section": "cp"
+  },
+  {
+   "id": "afniah-plumbing-ff-2026-12-28",
+   "type": "job",
+   "title": "Sr. Plumbing & Fire Fighting Engineer",
+   "org": "Afniah Consulting Engineering",
+   "place": "مصر الجديدة، القاهرة، مصر",
+   "deadline": "",
+   "details": "مهندس أول صحي ومكافحة حريق في مكتب استشاري: تصميم شبكات الصحي ومكافحة الحريق ومراجعة الرسومات والتنسيق مع باقي تخصصات MEP.",
+   "url": "https://wuzzuf.net/jobs/p/spbg8m16dkzi-sr-plumbing-fire-fighting-engineer-afniah-consulting-engineering-cairo-egypt",
+   "section": "mep"
   },
   {
    "id": "highart-electrical-to-2026-12-25",
