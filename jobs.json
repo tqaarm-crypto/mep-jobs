@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:50:00+02:00",
+ "updated": "2026-12-29T08:25:00+02:00",
  "items": [
   {
    "id": "shell-gas-processing-2026-12-18",
@@ -35,17 +35,6 @@
    "section": "gas"
   },
   {
-   "id": "wood-tpe5-pipeline-2026-12-14",
-   "type": "job",
-   "title": "TPE V – Principal Pipeline Engineer",
-   "org": "Wood",
-   "place": "الخبر، السعودية",
-   "deadline": "",
-   "details": "مهندس خطوط أنابيب رئيسي بخبرة في التصميم الهندسي لمشاريع النفط والغاز والمصافي والبتروكيماويات، ضمن فريق Wood بالخبر. العمل من الموقع.",
-   "url": "https://ehif.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/34123",
-   "section": "gas"
-  },
-  {
    "id": "natgas-design-2026-12-03",
    "type": "job",
    "title": "Design Engineer – Gas Networks",
@@ -66,6 +55,17 @@
    "details": "كورس ASME الرسمي لمعيار B31.8 في تصميم وتشغيل وصيانة وإصلاح خطوط نقل وتوزيع الغاز الطبيعي، بيُقدَّم كفصل افتراضي بمحاضرات يومية والمواعيد بتتحدث على صفحة ASME.",
    "url": "https://www.asme.org/learning-development/find-course/asme-b31-8-gas-transmission-distribution-piping-systems",
    "section": "gas"
+  },
+  {
+   "id": "qchem-corrosion-materials-2026-12-28",
+   "type": "job",
+   "title": "Corrosion & Materials Engineer",
+   "org": "Qatar Chemical Company (Q-Chem)",
+   "place": "الدوحة، قطر",
+   "deadline": "",
+   "details": "مهندس تآكل ومواد لمنشأة بتروكيماويات في قطر: اختيار المواد وإدارة التآكل ومتابعة تدهور المعدات ودعم سلامة الأصول. وظيفة دائمة وعمل من الموقع.",
+   "url": "https://www.collective.work/jobs/en/corrosion-and-materials-engineer-cmy7d12n71sxf01gs1v30bou5-eb9q",
+   "section": "cp"
   },
   {
    "id": "aramco-downstream-corrosion-2026-12-27",
@@ -340,17 +340,6 @@
    "deadline": "",
    "details": "إعداد ومراجعة الرسومات التنفيذية المنسّقة (shop drawings) لأنظمة MEP والتنسيق بين التخصصات. يشترط خبرة خليجية وخبرة في مقاولات MEP، والراتب المعلن 8–10 آلاف درهم.",
    "url": "https://www.qarera.com/job/3539760",
-   "section": "mep"
-  },
-  {
-   "id": "alghanim-winter-intern-2027",
-   "type": "internship",
-   "title": "Alghanim International Winter Internship Program 2027",
-   "org": "Alghanim International Egypt",
-   "place": "القاهرة، مصر والشارقة، الإمارات",
-   "deadline": "",
-   "details": "برنامج تدريب شتوي لحديثي التخرج في تخصصات الهندسة والتسويق والمحاسبة والقانون، عمل من المقر، والتقديم مفتوح على صفحة البرنامج.",
-   "url": "https://egyincs.com/opportunities/alghanim-international-winter-internship-program/",
    "section": "mep"
   },
   {
