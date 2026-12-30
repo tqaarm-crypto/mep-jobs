@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:25:00+02:00",
+ "updated": "2026-12-30T09:00:00+02:00",
  "items": [
   {
    "id": "shell-gas-processing-2026-12-18",
@@ -55,6 +55,17 @@
    "details": "كورس ASME الرسمي لمعيار B31.8 في تصميم وتشغيل وصيانة وإصلاح خطوط نقل وتوزيع الغاز الطبيعي، بيُقدَّم كفصل افتراضي بمحاضرات يومية والمواعيد بتتحدث على صفحة ASME.",
    "url": "https://www.asme.org/learning-development/find-course/asme-b31-8-gas-transmission-distribution-piping-systems",
    "section": "gas"
+  },
+  {
+   "id": "duncanross-lead-materials-corrosion-2026-12-30",
+   "type": "job",
+   "title": "Lead Materials & Corrosion Engineer",
+   "org": "Duncan & Ross Consulting",
+   "place": "أبوظبي، الإمارات",
+   "deadline": "",
+   "details": "قيادة هندسة المواد وإدارة التآكل في مراحل FEED والتصميم التفصيلي لمشاريع النفط والغاز والصناعة: اختيار المواد واستراتيجيات التحكم في التآكل ومراجعة المخرجات الهندسية. الإعلان على صفحة التوظيف الرسمية للشركة.",
+   "url": "https://www.careers-page.com/duncan-ross-management-consultancies/job/Y67R44W9",
+   "section": "cp"
   },
   {
    "id": "qchem-corrosion-materials-2026-12-28",
