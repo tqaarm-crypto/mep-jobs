@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-30T09:00:00+02:00",
+ "updated": "2026-12-31T08:15:00+02:00",
  "items": [
+  {
+   "id": "aramco-engineering-graduates-2026-12-28",
+   "type": "internship",
+   "title": "Engineering Graduates (less than three years of experience)",
+   "org": "Saudi Aramco",
+   "place": "الظهران، السعودية",
+   "deadline": "2027-12-31",
+   "details": "برنامج توظيف لمهندسين حديثي التخرج (أقل من 3 سنوات خبرة) في أرامكو بالظهران: تحليل وتصميم وتنسيق ومراقبة المشاريع في التخصصات الهندسية المختلفة. التقديم مفتوح من 28 ديسمبر 2026 لحد 31 ديسمبر 2027.",
+   "url": "https://careers.aramco.com/saudi/job/Engineering-Graduates-%28less-than-three-years-of-work-experience%29/766636323/",
+   "section": "gas"
+  },
   {
    "id": "shell-gas-processing-2026-12-18",
    "type": "job",
@@ -21,17 +32,6 @@
    "deadline": "",
    "details": "قيادة أعمال هندسة خطوط الأنابيب في مشروع قائم بأبوظبي بعقد كامل الوقت. مطلوب بكالوريوس هندسة ميكانيكا أو مدنية أو خطوط أنابيب وخبرة 15 سنة أو أكثر.",
    "url": "https://latestgulfjobs.com/jobs/lead-engineer-pipeline-abu-dhabi-18-dec-2026/",
-   "section": "gas"
-  },
-  {
-   "id": "worley-lead-pipeline-2026-12-16",
-   "type": "job",
-   "title": "Lead Pipeline Engineer",
-   "org": "Worley",
-   "place": "أبوظبي، الإمارات",
-   "deadline": "",
-   "details": "وظيفة قيادية في هندسة خطوط الأنابيب ضمن فريق الطاقة والكيماويات والموارد في Worley بأبوظبي، لمشاريع أدنوك بنموذج PMC. المستوى Senior والعمل من الموقع.",
-   "url": "https://notify.careers/postings/95ac6aaf-8a3e-4f0a-91bd-d1785076eeab",
    "section": "gas"
   },
   {
@@ -252,17 +252,6 @@
    "deadline": "",
    "details": "مهندس MEP في مكتب استشارات هندسية بدبي: دوام كامل وعمل من الموقع على أنظمة الميكانيكا والكهرباء والصحي للمشاريع، مع إجادة AutoCAD والالتزام بالكود.",
    "url": "https://www.collective.work/jobs/en/mechanical-electrical-and-plumbing-engineer-cmxvr1tx8cob101e9gnp38a07-139y",
-   "section": "mep"
-  },
-  {
-   "id": "siemens-power-intern-2026-12-16",
-   "type": "internship",
-   "title": "Power System (Part-Time) Internship",
-   "org": "Siemens (Smart Infrastructure)",
-   "place": "القاهرة، مصر",
-   "deadline": "",
-   "details": "تدريب دوام جزئي لأنظمة القوى والحماية في Siemens Smart Infrastructure بالقاهرة: دعم فريق الهندسة في دراسات أنظمة القوى والحماية وتطوير المهارات الفنية.",
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/533014",
    "section": "mep"
   },
   {
