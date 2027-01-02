@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:25:00+02:00",
+ "updated": "2027-01-02T08:30:00+02:00",
  "items": [
   {
    "id": "aramco-engineering-graduates-2026-12-28",
@@ -10,28 +10,6 @@
    "deadline": "2027-12-31",
    "details": "برنامج توظيف لمهندسين حديثي التخرج (أقل من 3 سنوات خبرة) في أرامكو بالظهران: تحليل وتصميم وتنسيق ومراقبة المشاريع في التخصصات الهندسية المختلفة. التقديم مفتوح من 28 ديسمبر 2026 لحد 31 ديسمبر 2027.",
    "url": "https://careers.aramco.com/saudi/job/Engineering-Graduates-%28less-than-three-years-of-work-experience%29/766636323/",
-   "section": "gas"
-  },
-  {
-   "id": "shell-gas-processing-2026-12-18",
-   "type": "job",
-   "title": "Lead Process Engineer – Gas Processing",
-   "org": "Shell",
-   "place": "المعادي، القاهرة، مصر",
-   "deadline": "",
-   "details": "وظيفة قيادية في هندسة العمليات لمعالجة الغاز داخل شل مصر (المعادي، القاهرة)، دوام كامل ومن مكتب الشركة. الإعلان على بوابة التوظيف الرسمية لشل.",
-   "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Lead-Process-Engineer---Gas-Processing_R215321-1",
-   "section": "gas"
-  },
-  {
-   "id": "cppe-lead-pipeline-2026-12-18",
-   "type": "job",
-   "title": "Lead Engineer (Pipeline)",
-   "org": "China Petroleum Pipeline Engineering (CPPE-AD)",
-   "place": "أبوظبي، الإمارات",
-   "deadline": "",
-   "details": "قيادة أعمال هندسة خطوط الأنابيب في مشروع قائم بأبوظبي بعقد كامل الوقت. مطلوب بكالوريوس هندسة ميكانيكا أو مدنية أو خطوط أنابيب وخبرة 15 سنة أو أكثر.",
-   "url": "https://latestgulfjobs.com/jobs/lead-engineer-pipeline-abu-dhabi-18-dec-2026/",
    "section": "gas"
   },
   {
@@ -109,17 +87,6 @@
    "deadline": "",
    "details": "مهندس ميتالورجيا وتآكل بعقد مؤقت 6 شهور ودوام كامل: اختيار المواد واللحام والمعالجة الحرارية وإدارة التآكل وتحليل الأعطال في منشآت النفط والغاز والبتروكيماويات. الإعلان على صفحة التوظيف الرسمية لـSPIE.",
    "url": "https://spiegse-career.talent-soft.com/offre-de-emploi/emploi-metallurgical-engineer-corrosion-m-f_45739.aspx",
-   "section": "cp"
-  },
-  {
-   "id": "kbr-cp-inspection-2026-12-19",
-   "type": "job",
-   "title": "Senior Inspection Engineer – Cathodic Protection (PMC)",
-   "org": "KBR",
-   "place": "أبوظبي، الإمارات",
-   "deadline": "",
-   "details": "تفتيش واختبار وتقييم أنظمة الحماية الكاثودية (تيار قسري وأنودات قابلة للاستهلاك) في مشاريع EPC كبرى بدور PMC. الإعلان منشور على بوابة التوظيف الرسمية لـKBR.",
-   "url": "https://kbr.wd5.myworkdayjobs.com/en-US/KBR_Careers/job/Senior-Inspection-Engineer-specializing-in-Cathodic-Protection--CP-_R2132567-1",
    "section": "cp"
   },
   {
